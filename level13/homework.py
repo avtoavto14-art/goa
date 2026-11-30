@@ -1,11 +1,12 @@
-1#.
+#1.
 number1 = 20
 number2 = 15
 
 (number1>number2)
 
-2#.
+#2.
 exam_point = input("შეიყვანე გამოცდის ქულა")
+
 
 3#.
 temperature = input("შეიყვანე ტემპერატურა")

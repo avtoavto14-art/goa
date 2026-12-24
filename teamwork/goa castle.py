@@ -32,7 +32,6 @@ right(90)
 forward(50)
 right(90)
 forward(35)
-
 penup()
 goto(125,200)
 pendown()
